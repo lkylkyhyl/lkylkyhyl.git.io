@@ -92,3 +92,9 @@ hdfs dfs -cat /user/sasuke/mr_out/gc/part-r-00000
 
 [实验三代码与报告](lab03_pagerank/README.md) 包含 HBase Java API 与 Shell 操作、
 Hadoop MapReduce 和 Spark RDD 两种 PageRank 实现、十轮计算结果及 PDF 实验报告。
+
+---
+
+## 实验四 并行化数据挖掘算法设计 (Spark RDD SON / Apriori)
+
+[实验四代码与报告](lab04_datamining/README.md) 基于公开零售购物篮事务数据集（`groceries.csv`，9,835 条交易、169 种商品），分别实现单机非并行化 Apriori（`lab04_datamining/src/apriori_local.py`）与 YARN 伪分布式 Spark RDD 两阶段并行化 SON 算法（`lab04_datamining/src/son_apriori_spark.py`），挖掘出 1,001 个频繁项集与 487 条关联规则，并通过 `diff -s`、`sha256sum` 与独立校验脚本验证两者结果字节级 100% 一致，附 [`202400390065-侯亚琳-实验四.pdf`](lab04_datamining/202400390065-侯亚琳-实验四.pdf)。

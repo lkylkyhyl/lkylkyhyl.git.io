@@ -1,0 +1,29 @@
+{
+  "mode": "spark_rdd_son_apriori",
+  "spark_master": "yarn",
+  "spark_app_id": "application_1796696230181_0001",
+  "rdd_partitions": 4,
+  "num_transactions": 9835,
+  "unique_items": 169,
+  "min_support_ratio": 0.005,
+  "min_support_count": 50,
+  "min_confidence": 0.3,
+  "son_global_candidates_total": 1840,
+  "son_global_candidates_by_k": {
+    "1": 129,
+    "2": 988,
+    "3": 651,
+    "4": 72
+  },
+  "frequent_counts_by_k": {
+    "1": 120,
+    "2": 605,
+    "3": 264,
+    "4": 12
+  },
+  "total_frequent_itemsets": 1001,
+  "total_association_rules": 487,
+  "phase1_seconds": 22.6314,
+  "phase2_seconds": 16.3653,
+  "elapsed_seconds": 308.03
+}

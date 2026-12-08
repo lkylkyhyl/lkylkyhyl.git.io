@@ -1,0 +1,24 @@
+{
+  "mode": "local_sequential_apriori",
+  "num_transactions": 9835,
+  "unique_items": 169,
+  "min_support_ratio": 0.005,
+  "min_support_count": 50,
+  "min_confidence": 0.3,
+  "candidate_counts_by_k": {
+    "1": 169,
+    "2": 7140,
+    "3": 3458,
+    "4": 152,
+    "5": 0
+  },
+  "frequent_counts_by_k": {
+    "1": 120,
+    "2": 605,
+    "3": 264,
+    "4": 12
+  },
+  "total_frequent_itemsets": 1001,
+  "total_association_rules": 487,
+  "elapsed_seconds": 2.0805
+}

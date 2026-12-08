@@ -1,0 +1,1002 @@
+k	itemset	count	support
+1	whole milk	2513	0.2555160142
+1	other vegetables	1903	0.1934926284
+1	rolls/buns	1809	0.1839349263
+1	soda	1715	0.1743772242
+1	yogurt	1372	0.1395017794
+1	bottled water	1087	0.1105236401
+1	root vegetables	1072	0.1089984748
+1	tropical fruit	1032	0.1049313676
+1	shopping bags	969	0.0985256736
+1	sausage	924	0.0939501779
+1	pastry	875	0.0889679715
+1	citrus fruit	814	0.0827656329
+1	bottled beer	792	0.0805287239
+1	newspapers	785	0.0798169802
+1	canned beer	764	0.0776817489
+1	pip fruit	744	0.0756481952
+1	fruit/vegetable juice	711	0.0722928317
+1	whipped/sour cream	705	0.0716827656
+1	brown bread	638	0.0648703610
+1	domestic eggs	624	0.0634468734
+1	frankfurter	580	0.0589730554
+1	margarine	576	0.0585663447
+1	coffee	571	0.0580579563
+1	pork	567	0.0576512456
+1	butter	545	0.0554143366
+1	curd	524	0.0532791052
+1	beef	516	0.0524656838
+1	napkins	515	0.0523640061
+1	chocolate	488	0.0496187087
+1	frozen vegetables	473	0.0480935435
+1	chicken	422	0.0429079817
+1	white bread	414	0.0420945602
+1	cream cheese	390	0.0396542959
+1	waffles	378	0.0384341637
+1	salty snack	372	0.0378240976
+1	long life bakery product	368	0.0374173869
+1	dessert	365	0.0371123538
+1	sugar	333	0.0338586680
+1	UHT-milk	329	0.0334519573
+1	berries	327	0.0332486019
+1	hamburger meat	327	0.0332486019
+1	hygiene articles	324	0.0329435689
+1	onions	305	0.0310116929
+1	specialty chocolate	299	0.0304016268
+1	candy	294	0.0298932384
+1	frozen meals	279	0.0283680732
+1	misc. beverages	279	0.0283680732
+1	oil	276	0.0280630402
+1	butter milk	275	0.0279613625
+1	specialty bar	269	0.0273512964
+1	beverages	256	0.0260294865
+1	ham	256	0.0260294865
+1	meat	254	0.0258261312
+1	ice cream	246	0.0250127097
+1	hard cheese	241	0.0245043213
+1	sliced cheese	241	0.0245043213
+1	cat food	229	0.0232841891
+1	grapes	220	0.0223690900
+1	chewing gum	207	0.0210472801
+1	detergent	189	0.0192170819
+1	red/blush wine	189	0.0192170819
+1	white wine	187	0.0190137265
+1	pickled vegetables	176	0.0178952720
+1	baking powder	174	0.0176919166
+1	semi-finished bread	174	0.0176919166
+1	dishes	173	0.0175902389
+1	flour	171	0.0173868836
+1	pot plants	170	0.0172852059
+1	soft cheese	168	0.0170818505
+1	processed cheese	163	0.0165734621
+1	herbs	160	0.0162684291
+1	canned fish	148	0.0150482969
+1	pasta	148	0.0150482969
+1	seasonal products	140	0.0142348754
+1	cake bar	130	0.0132180986
+1	packaged fruit/vegetables	128	0.0130147433
+1	mustard	118	0.0119979664
+1	frozen fish	115	0.0116929334
+1	cling film/bags	112	0.0113879004
+1	spread cheese	110	0.0111845450
+1	liquor	109	0.0110828673
+1	canned vegetables	106	0.0107778343
+1	frozen dessert	106	0.0107778343
+1	salt	106	0.0107778343
+1	dish cleaner	103	0.0104728012
+1	flower (seeds)	102	0.0103711235
+1	condensed milk	101	0.0102694459
+1	roll products	101	0.0102694459
+1	pet care	93	0.0094560244
+1	photo/film	91	0.0092526690
+1	mayonnaise	90	0.0091509914
+1	chocolate marshmallow	89	0.0090493137
+1	sweet spreads	89	0.0090493137
+1	candles	88	0.0089476360
+1	dog food	84	0.0085409253
+1	specialty cheese	84	0.0085409253
+1	frozen potato products	83	0.0084392476
+1	house keeping products	82	0.0083375699
+1	turkey	80	0.0081342145
+1	Instant food products	79	0.0080325369
+1	liquor (appetizer)	78	0.0079308592
+1	rice	75	0.0076258261
+1	instant coffee	73	0.0074224708
+1	popcorn	71	0.0072191154
+1	zwieback	68	0.0069140824
+1	soups	67	0.0068124047
+1	finished products	64	0.0065073716
+1	vinegar	64	0.0065073716
+1	female sanitary products	60	0.0061006609
+1	kitchen towels	59	0.0059989832
+1	dental care	57	0.0057956279
+1	cereals	56	0.0056939502
+1	sparkling wine	55	0.0055922725
+1	sauces	54	0.0054905948
+1	softener	54	0.0054905948
+1	jam	53	0.0053889171
+1	spices	51	0.0051855618
+1	cleaner	50	0.0050838841
+1	curd cheese	50	0.0050838841
+1	liver loaf	50	0.0050838841
+2	other vegetables,whole milk	736	0.0748347738
+2	rolls/buns,whole milk	557	0.0566344687
+2	whole milk,yogurt	551	0.0560244026
+2	root vegetables,whole milk	481	0.0489069649
+2	other vegetables,root vegetables	466	0.0473817997
+2	other vegetables,yogurt	427	0.0434163701
+2	other vegetables,rolls/buns	419	0.0426029487
+2	tropical fruit,whole milk	416	0.0422979156
+2	soda,whole milk	394	0.0400610066
+2	rolls/buns,soda	377	0.0383324860
+2	other vegetables,tropical fruit	353	0.0358922217
+2	bottled water,whole milk	338	0.0343670564
+2	rolls/buns,yogurt	338	0.0343670564
+2	pastry,whole milk	327	0.0332486019
+2	other vegetables,soda	322	0.0327402135
+2	whipped/sour cream,whole milk	317	0.0322318251
+2	rolls/buns,sausage	301	0.0306049822
+2	citrus fruit,whole milk	300	0.0305033045
+2	pip fruit,whole milk	296	0.0300965938
+2	domestic eggs,whole milk	295	0.0299949161
+2	sausage,whole milk	294	0.0298932384
+2	tropical fruit,yogurt	288	0.0292831723
+2	bottled water,soda	285	0.0289781393
+2	citrus fruit,other vegetables	284	0.0288764616
+2	other vegetables,whipped/sour cream	284	0.0288764616
+2	butter,whole milk	271	0.0275546518
+2	newspapers,whole milk	269	0.0273512964
+2	soda,yogurt	269	0.0273512964
+2	other vegetables,sausage	265	0.0269445857
+2	fruit/vegetable juice,whole milk	262	0.0266395526
+2	curd,whole milk	257	0.0261311642
+2	other vegetables,pip fruit	257	0.0261311642
+2	root vegetables,yogurt	254	0.0258261312
+2	brown bread,whole milk	248	0.0252160651
+2	bottled water,other vegetables	244	0.0248093543
+2	rolls/buns,tropical fruit	242	0.0246059990
+2	shopping bags,soda	242	0.0246059990
+2	shopping bags,whole milk	241	0.0245043213
+2	rolls/buns,root vegetables	239	0.0243009659
+2	sausage,soda	239	0.0243009659
+2	bottled water,rolls/buns	238	0.0241992883
+2	margarine,whole milk	238	0.0241992883
+2	other vegetables,shopping bags	228	0.0231825114
+2	bottled water,yogurt	226	0.0229791561
+2	other vegetables,pastry	222	0.0225724453
+2	domestic eggs,other vegetables	219	0.0222674123
+2	pork,whole milk	218	0.0221657346
+2	citrus fruit,yogurt	213	0.0216573462
+2	other vegetables,pork	213	0.0216573462
+2	beef,whole milk	209	0.0212506355
+2	fruit/vegetable juice,other vegetables	207	0.0210472801
+2	pastry,soda	207	0.0210472801
+2	root vegetables,tropical fruit	207	0.0210472801
+2	pastry,rolls/buns	206	0.0209456024
+2	soda,tropical fruit	205	0.0208439248
+2	whipped/sour cream,yogurt	204	0.0207422471
+2	frankfurter,whole milk	202	0.0205388917
+2	bottled beer,whole milk	201	0.0204372140
+2	frozen vegetables,whole milk	201	0.0204372140
+2	pip fruit,tropical fruit	201	0.0204372140
+2	butter,other vegetables	197	0.0200305033
+2	citrus fruit,tropical fruit	196	0.0199288256
+2	beef,other vegetables	194	0.0197254703
+2	margarine,other vegetables	194	0.0197254703
+2	napkins,whole milk	194	0.0197254703
+2	newspapers,rolls/buns	194	0.0197254703
+2	sausage,yogurt	193	0.0196237926
+2	rolls/buns,shopping bags	192	0.0195221149
+2	newspapers,other vegetables	190	0.0193187595
+2	frankfurter,rolls/buns	189	0.0192170819
+2	brown bread,other vegetables	184	0.0187086934
+2	coffee,whole milk	184	0.0187086934
+2	fruit/vegetable juice,yogurt	184	0.0187086934
+2	root vegetables,soda	183	0.0186070158
+2	bottled water,tropical fruit	182	0.0185053381
+2	fruit/vegetable juice,soda	181	0.0184036604
+2	pip fruit,yogurt	177	0.0179969497
+2	chicken,other vegetables	176	0.0178952720
+2	frozen vegetables,other vegetables	175	0.0177935943
+2	citrus fruit,root vegetables	174	0.0176919166
+2	pastry,yogurt	174	0.0176919166
+2	chicken,whole milk	173	0.0175902389
+2	beef,root vegetables	171	0.0173868836
+2	curd,yogurt	170	0.0172852059
+2	curd,other vegetables	169	0.0171835282
+2	root vegetables,whipped/sour cream	168	0.0170818505
+2	white bread,whole milk	168	0.0170818505
+2	bottled beer,soda	167	0.0169801729
+2	citrus fruit,rolls/buns	165	0.0167768175
+2	chocolate,whole milk	164	0.0166751398
+2	cream cheese,whole milk	162	0.0164717844
+2	frankfurter,other vegetables	162	0.0164717844
+2	bottled beer,other vegetables	159	0.0161667514
+2	bottled beer,bottled water	155	0.0157600407
+2	bottled water,root vegetables	154	0.0156583630
+2	domestic eggs,rolls/buns	154	0.0156583630
+2	sausage,shopping bags	154	0.0156583630
+2	pip fruit,root vegetables	153	0.0155566853
+2	newspapers,yogurt	151	0.0153533299
+2	shopping bags,yogurt	150	0.0152516523
+2	sugar,whole milk	148	0.0150482969
+2	root vegetables,sausage	147	0.0149466192
+2	hamburger meat,whole milk	145	0.0147432639
+2	margarine,rolls/buns	145	0.0147432639
+2	butter,yogurt	144	0.0146415862
+2	newspapers,soda	144	0.0146415862
+2	rolls/buns,whipped/sour cream	144	0.0146415862
+2	brown bread,yogurt	143	0.0145399085
+2	fruit/vegetable juice,rolls/buns	143	0.0145399085
+2	napkins,other vegetables	142	0.0144382308
+2	domestic eggs,root vegetables	141	0.0143365531
+2	domestic eggs,yogurt	141	0.0143365531
+2	bottled water,fruit/vegetable juice	140	0.0142348754
+2	margarine,yogurt	140	0.0142348754
+2	onions,other vegetables	140	0.0142348754
+2	pip fruit,rolls/buns	137	0.0139298424
+2	sausage,tropical fruit	137	0.0139298424
+2	canned beer,soda	136	0.0138281647
+2	citrus fruit,pip fruit	136	0.0138281647
+2	hamburger meat,other vegetables	136	0.0138281647
+2	tropical fruit,whipped/sour cream	136	0.0138281647
+2	cream cheese,other vegetables	135	0.0137264870
+2	dessert,whole milk	135	0.0137264870
+2	fruit/vegetable juice,tropical fruit	135	0.0137264870
+2	other vegetables,white bread	135	0.0137264870
+2	beef,rolls/buns	134	0.0136248094
+2	bottled beer,rolls/buns	134	0.0136248094
+2	pork,root vegetables	134	0.0136248094
+2	bottled water,citrus fruit	133	0.0135231317
+2	chocolate,soda	133	0.0135231317
+2	long life bakery product,whole milk	133	0.0135231317
+2	shopping bags,tropical fruit	133	0.0135231317
+2	butter,rolls/buns	132	0.0134214540
+2	coffee,other vegetables	132	0.0134214540
+2	pip fruit,soda	131	0.0133197763
+2	pastry,tropical fruit	130	0.0132180986
+2	butter,root vegetables	127	0.0129130656
+2	citrus fruit,soda	126	0.0128113879
+2	hygiene articles,whole milk	126	0.0128113879
+2	root vegetables,shopping bags	126	0.0128113879
+2	chocolate,other vegetables	125	0.0127097102
+2	waffles,whole milk	125	0.0127097102
+2	brown bread,rolls/buns	124	0.0126080325
+2	brown bread,soda	124	0.0126080325
+2	pastry,sausage	123	0.0125063549
+2	cream cheese,yogurt	122	0.0124046772
+2	domestic eggs,soda	122	0.0124046772
+2	frozen vegetables,yogurt	122	0.0124046772
+2	napkins,yogurt	121	0.0123029995
+2	onions,whole milk	119	0.0120996441
+2	bottled water,sausage	118	0.0119979664
+2	fruit/vegetable juice,root vegetables	118	0.0119979664
+2	napkins,soda	118	0.0119979664
+2	pastry,shopping bags	117	0.0118962888
+2	pork,soda	117	0.0118962888
+2	berries,whole milk	116	0.0117946111
+2	chocolate,rolls/buns	116	0.0117946111
+2	newspapers,tropical fruit	116	0.0117946111
+2	beef,yogurt	115	0.0116929334
+2	napkins,rolls/buns	115	0.0116929334
+2	butter milk,whole milk	114	0.0115912557
+2	dessert,other vegetables	114	0.0115912557
+2	frozen vegetables,root vegetables	114	0.0115912557
+2	soda,whipped/sour cream	114	0.0115912557
+2	ham,whole milk	113	0.0114895780
+2	newspapers,root vegetables	113	0.0114895780
+2	canned beer,shopping bags	112	0.0113879004
+2	domestic eggs,tropical fruit	112	0.0113879004
+2	bottled water,newspapers	111	0.0112862227
+2	canned beer,rolls/buns	111	0.0112862227
+2	citrus fruit,sausage	111	0.0112862227
+2	frankfurter,soda	111	0.0112862227
+2	oil,whole milk	111	0.0112862227
+2	pork,rolls/buns	111	0.0112862227
+2	frankfurter,yogurt	110	0.0111845450
+2	salty snack,whole milk	110	0.0111845450
+2	margarine,root vegetables	109	0.0110828673
+2	bottled water,shopping bags	108	0.0109811896
+2	coffee,rolls/buns	108	0.0109811896
+2	pastry,root vegetables	108	0.0109811896
+2	chicken,root vegetables	107	0.0108795119
+2	citrus fruit,whipped/sour cream	107	0.0108795119
+2	curd,root vegetables	107	0.0108795119
+2	other vegetables,salty snack	106	0.0107778343
+2	other vegetables,sugar	106	0.0107778343
+2	pip fruit,sausage	106	0.0107778343
+2	sliced cheese,whole milk	106	0.0107778343
+2	brown bread,sausage	105	0.0106761566
+2	brown bread,tropical fruit	105	0.0106761566
+2	fruit/vegetable juice,shopping bags	105	0.0106761566
+2	long life bakery product,other vegetables	105	0.0106761566
+2	pastry,pip fruit	105	0.0106761566
+2	berries,yogurt	104	0.0105744789
+2	bottled water,pip fruit	104	0.0105744789
+2	curd,whipped/sour cream	103	0.0104728012
+2	butter milk,other vegetables	102	0.0103711235
+2	citrus fruit,domestic eggs	102	0.0103711235
+2	citrus fruit,fruit/vegetable juice	102	0.0103711235
+2	berries,other vegetables	101	0.0102694459
+2	bottled water,margarine	101	0.0102694459
+2	curd,tropical fruit	101	0.0102694459
+2	soda,white bread	101	0.0102694459
+2	brown bread,root vegetables	100	0.0101677682
+2	butter,whipped/sour cream	100	0.0101677682
+2	frankfurter,root vegetables	100	0.0101677682
+2	frozen vegetables,rolls/buns	100	0.0101677682
+2	margarine,soda	100	0.0101677682
+2	curd,rolls/buns	99	0.0100660905
+2	frankfurter,sausage	99	0.0100660905
+2	fruit/vegetable juice,sausage	99	0.0100660905
+2	hard cheese,whole milk	99	0.0100660905
+2	napkins,tropical fruit	99	0.0100660905
+2	other vegetables,waffles	99	0.0100660905
+2	butter,tropical fruit	98	0.0099644128
+2	coffee,soda	98	0.0099644128
+2	cream cheese,rolls/buns	98	0.0099644128
+2	domestic eggs,whipped/sour cream	98	0.0099644128
+2	meat,other vegetables	98	0.0099644128
+2	meat,whole milk	98	0.0099644128
+2	napkins,root vegetables	98	0.0099644128
+2	oil,other vegetables	98	0.0099644128
+2	dessert,soda	97	0.0098627351
+2	dessert,yogurt	97	0.0098627351
+2	frozen meals,whole milk	97	0.0098627351
+2	citrus fruit,pastry	96	0.0097610574
+2	citrus fruit,shopping bags	96	0.0097610574
+2	coffee,yogurt	96	0.0097610574
+2	bottled beer,root vegetables	95	0.0096593798
+2	brown bread,pastry	95	0.0096593798
+2	butter,domestic eggs	95	0.0096593798
+2	chicken,rolls/buns	95	0.0096593798
+2	domestic eggs,sausage	94	0.0095577021
+2	fruit/vegetable juice,pip fruit	94	0.0095577021
+2	hygiene articles,other vegetables	94	0.0095577021
+2	pork,yogurt	94	0.0095577021
+2	soda,waffles	94	0.0095577021
+2	frankfurter,tropical fruit	93	0.0094560244
+2	hard cheese,other vegetables	93	0.0094560244
+2	onions,root vegetables	93	0.0094560244
+2	coffee,shopping bags	92	0.0093543467
+2	margarine,tropical fruit	92	0.0093543467
+2	pip fruit,shopping bags	92	0.0093543467
+2	salty snack,soda	92	0.0093543467
+2	baking powder,whole milk	91	0.0092526690
+2	bottled beer,yogurt	91	0.0092526690
+2	brown bread,shopping bags	91	0.0092526690
+2	chocolate,yogurt	91	0.0092526690
+2	pip fruit,whipped/sour cream	91	0.0092526690
+2	bottled water,domestic eggs	90	0.0091509914
+2	butter,citrus fruit	90	0.0091509914
+2	ham,other vegetables	90	0.0091509914
+2	rolls/buns,waffles	90	0.0091509914
+2	berries,whipped/sour cream	89	0.0090493137
+2	canned beer,other vegetables	89	0.0090493137
+2	domestic eggs,pastry	89	0.0090493137
+2	domestic eggs,shopping bags	89	0.0090493137
+2	fruit/vegetable juice,whipped/sour cream	89	0.0090493137
+2	grapes,other vegetables	89	0.0090493137
+2	other vegetables,sliced cheese	89	0.0090493137
+2	sausage,whipped/sour cream	89	0.0090493137
+2	white bread,yogurt	89	0.0090493137
+2	bottled water,butter	88	0.0089476360
+2	bottled water,pastry	88	0.0089476360
+2	detergent,whole milk	88	0.0089476360
+2	butter,soda	87	0.0088459583
+2	canned beer,whole milk	87	0.0088459583
+2	cat food,whole milk	87	0.0088459583
+2	bottled water,whipped/sour cream	86	0.0087442806
+2	frozen vegetables,tropical fruit	86	0.0087442806
+2	long life bakery product,yogurt	86	0.0087442806
+2	tropical fruit,white bread	86	0.0087442806
+2	bottled water,napkins	85	0.0086426029
+2	butter,sausage	85	0.0086426029
+2	candy,soda	85	0.0086426029
+2	domestic eggs,pip fruit	85	0.0086426029
+2	frozen vegetables,soda	85	0.0086426029
+2	hamburger meat,rolls/buns	85	0.0086426029
+2	butter milk,yogurt	84	0.0085409253
+2	fruit/vegetable juice,pastry	84	0.0085409253
+2	margarine,pip fruit	84	0.0085409253
+2	pork,tropical fruit	84	0.0085409253
+2	beef,citrus fruit	83	0.0084392476
+2	flour,whole milk	83	0.0084392476
+2	newspapers,pastry	83	0.0084392476
+2	brown bread,citrus fruit	82	0.0083375699
+2	brown bread,fruit/vegetable juice	82	0.0083375699
+2	chicken,soda	82	0.0083375699
+2	chicken,yogurt	82	0.0083375699
+2	citrus fruit,newspapers	82	0.0083375699
+2	domestic eggs,margarine	82	0.0083375699
+2	frankfurter,pastry	82	0.0083375699
+2	bottled beer,tropical fruit	81	0.0082358922
+2	bottled water,brown bread	81	0.0082358922
+2	candy,whole milk	81	0.0082358922
+2	frankfurter,shopping bags	81	0.0082358922
+2	fruit/vegetable juice,newspapers	81	0.0082358922
+2	pork,whipped/sour cream	81	0.0082358922
+2	UHT-milk,other vegetables	80	0.0081342145
+2	beef,soda	80	0.0081342145
+2	chocolate,shopping bags	80	0.0081342145
+2	chocolate,tropical fruit	80	0.0081342145
+2	curd,soda	80	0.0081342145
+2	bottled water,canned beer	79	0.0080325369
+2	butter,fruit/vegetable juice	79	0.0080325369
+2	chocolate,pastry	79	0.0080325369
+2	domestic eggs,fruit/vegetable juice	79	0.0080325369
+2	newspapers,sausage	79	0.0080325369
+2	sliced cheese,yogurt	79	0.0080325369
+2	specialty chocolate,whole milk	79	0.0080325369
+2	citrus fruit,margarine	78	0.0079308592
+2	frozen vegetables,whipped/sour cream	78	0.0079308592
+2	long life bakery product,rolls/buns	78	0.0079308592
+2	root vegetables,white bread	78	0.0079308592
+2	shopping bags,whipped/sour cream	78	0.0079308592
+2	bottled beer,sausage	77	0.0078291815
+2	curd,pip fruit	77	0.0078291815
+2	frozen vegetables,fruit/vegetable juice	77	0.0078291815
+2	herbs,other vegetables	76	0.0077275038
+2	herbs,whole milk	76	0.0077275038
+2	UHT-milk,soda	75	0.0076258261
+2	beef,pork	75	0.0076258261
+2	beef,tropical fruit	75	0.0076258261
+2	brown bread,newspapers	75	0.0076258261
+2	brown bread,pip fruit	75	0.0076258261
+2	butter milk,rolls/buns	75	0.0076258261
+2	butter,pastry	75	0.0076258261
+2	citrus fruit,napkins	75	0.0076258261
+2	curd,sausage	75	0.0076258261
+2	long life bakery product,soda	75	0.0076258261
+2	rolls/buns,sliced cheese	75	0.0076258261
+2	cream cheese,root vegetables	74	0.0075241484
+2	curd,pastry	74	0.0075241484
+2	frozen meals,other vegetables	74	0.0075241484
+2	pastry,whipped/sour cream	74	0.0075241484
+2	soft cheese,whole milk	74	0.0075241484
+2	waffles,yogurt	74	0.0075241484
+2	UHT-milk,yogurt	73	0.0074224708
+2	bottled water,pork	73	0.0074224708
+2	fruit/vegetable juice,white bread	73	0.0074224708
+2	shopping bags,white bread	73	0.0074224708
+2	UHT-milk,bottled water	72	0.0073207931
+2	baking powder,other vegetables	72	0.0073207931
+2	berries,soda	72	0.0073207931
+2	bottled water,coffee	72	0.0073207931
+2	bottled water,frankfurter	72	0.0073207931
+2	butter,pip fruit	72	0.0073207931
+2	coffee,root vegetables	72	0.0073207931
+2	frozen vegetables,pip fruit	72	0.0073207931
+2	grapes,whole milk	72	0.0073207931
+2	hygiene articles,yogurt	72	0.0073207931
+2	misc. beverages,soda	72	0.0073207931
+2	soda,sugar	72	0.0073207931
+2	chicken,whipped/sour cream	71	0.0072191154
+2	cream cheese,tropical fruit	71	0.0072191154
+2	frankfurter,pip fruit	71	0.0072191154
+2	napkins,shopping bags	71	0.0072191154
+2	napkins,whipped/sour cream	71	0.0072191154
+2	newspapers,whipped/sour cream	71	0.0072191154
+2	onions,yogurt	71	0.0072191154
+2	sausage,white bread	71	0.0072191154
+2	soda,specialty bar	71	0.0072191154
+2	brown bread,frankfurter	70	0.0071174377
+2	candy,rolls/buns	70	0.0071174377
+2	citrus fruit,curd	70	0.0071174377
+2	coffee,tropical fruit	70	0.0071174377
+2	margarine,newspapers	70	0.0071174377
+2	margarine,sausage	70	0.0071174377
+2	other vegetables,soft cheese	70	0.0071174377
+2	pickled vegetables,whole milk	70	0.0071174377
+2	semi-finished bread,whole milk	70	0.0071174377
+2	bottled beer,fruit/vegetable juice	69	0.0070157600
+2	domestic eggs,frankfurter	69	0.0070157600
+2	herbs,root vegetables	69	0.0070157600
+2	hygiene articles,soda	69	0.0070157600
+2	misc. beverages,whole milk	69	0.0070157600
+2	napkins,pastry	69	0.0070157600
+2	oil,root vegetables	69	0.0070157600
+2	pastry,waffles	69	0.0070157600
+2	processed cheese,whole milk	69	0.0070157600
+2	rolls/buns,sugar	69	0.0070157600
+2	sausage,sliced cheese	69	0.0070157600
+2	candy,other vegetables	68	0.0069140824
+2	chicken,citrus fruit	68	0.0069140824
+2	coffee,pastry	68	0.0069140824
+2	coffee,pip fruit	68	0.0069140824
+2	coffee,sausage	68	0.0069140824
+2	domestic eggs,newspapers	68	0.0069140824
+2	fruit/vegetable juice,napkins	68	0.0069140824
+2	ham,rolls/buns	68	0.0069140824
+2	meat,rolls/buns	68	0.0069140824
+2	newspapers,shopping bags	68	0.0069140824
+2	pot plants,whole milk	68	0.0069140824
+2	sugar,yogurt	68	0.0069140824
+2	beverages,whole milk	67	0.0068124047
+2	brown bread,domestic eggs	67	0.0068124047
+2	butter,curd	67	0.0068124047
+2	chocolate,fruit/vegetable juice	67	0.0068124047
+2	cream cheese,soda	67	0.0068124047
+2	dessert,rolls/buns	67	0.0068124047
+2	margarine,pastry	67	0.0068124047
+2	margarine,whipped/sour cream	67	0.0068124047
+2	onions,rolls/buns	67	0.0068124047
+2	beef,whipped/sour cream	66	0.0067107270
+2	berries,tropical fruit	66	0.0067107270
+2	butter,margarine	66	0.0067107270
+2	chicken,frozen vegetables	66	0.0067107270
+2	ham,yogurt	66	0.0067107270
+2	hygiene articles,tropical fruit	66	0.0067107270
+2	napkins,pip fruit	66	0.0067107270
+2	napkins,sausage	66	0.0067107270
+2	newspapers,pip fruit	66	0.0067107270
+2	berries,rolls/buns	65	0.0066090493
+2	berries,root vegetables	65	0.0066090493
+2	chocolate,sausage	65	0.0066090493
+2	citrus fruit,frozen vegetables	65	0.0066090493
+2	newspapers,pork	65	0.0066090493
+2	pip fruit,white bread	65	0.0066090493
+2	root vegetables,waffles	65	0.0066090493
+2	brown bread,margarine	64	0.0065073716
+2	cat food,other vegetables	64	0.0065073716
+2	citrus fruit,frankfurter	64	0.0065073716
+2	citrus fruit,pork	64	0.0065073716
+2	curd,domestic eggs	64	0.0065073716
+2	hamburger meat,yogurt	64	0.0065073716
+2	pork,sausage	64	0.0065073716
+2	rolls/buns,white bread	64	0.0065073716
+2	specialty bar,whole milk	64	0.0065073716
+2	UHT-milk,rolls/buns	63	0.0064056940
+2	beef,newspapers	63	0.0064056940
+2	chicken,tropical fruit	63	0.0064056940
+2	chocolate,citrus fruit	63	0.0064056940
+2	chocolate,root vegetables	63	0.0064056940
+2	citrus fruit,coffee	63	0.0064056940
+2	cream cheese,whipped/sour cream	63	0.0064056940
+2	detergent,other vegetables	63	0.0064056940
+2	frankfurter,margarine	63	0.0064056940
+2	frozen vegetables,pork	63	0.0064056940
+2	hard cheese,yogurt	63	0.0064056940
+2	margarine,pork	63	0.0064056940
+2	other vegetables,pickled vegetables	63	0.0064056940
+2	pork,shopping bags	63	0.0064056940
+2	root vegetables,sugar	63	0.0064056940
+2	beef,pastry	62	0.0063040163
+2	canned beer,sausage	62	0.0063040163
+2	curd,margarine	62	0.0063040163
+2	dessert,tropical fruit	62	0.0063040163
+2	flour,other vegetables	62	0.0063040163
+2	long life bakery product,tropical fruit	62	0.0063040163
+2	pastry,pork	62	0.0063040163
+2	soda,specialty chocolate	62	0.0063040163
+2	beef,bottled water	61	0.0062023386
+2	beef,margarine	61	0.0062023386
+2	bottled water,frozen vegetables	61	0.0062023386
+2	butter,chocolate	61	0.0062023386
+2	cat food,yogurt	61	0.0062023386
+2	chicken,domestic eggs	61	0.0062023386
+2	dessert,shopping bags	61	0.0062023386
+2	frankfurter,whipped/sour cream	61	0.0062023386
+2	frozen meals,soda	61	0.0062023386
+2	frozen meals,yogurt	61	0.0062023386
+2	fruit/vegetable juice,long life bakery product	61	0.0062023386
+2	fruit/vegetable juice,margarine	61	0.0062023386
+2	hamburger meat,root vegetables	61	0.0062023386
+2	napkins,newspapers	61	0.0062023386
+2	salty snack,yogurt	61	0.0062023386
+2	bottled beer,citrus fruit	60	0.0061006609
+2	bottled beer,margarine	60	0.0061006609
+2	bottled water,curd	60	0.0061006609
+2	chocolate,pip fruit	60	0.0061006609
+2	coffee,whipped/sour cream	60	0.0061006609
+2	cream cheese,pip fruit	60	0.0061006609
+2	grapes,tropical fruit	60	0.0061006609
+2	hygiene articles,napkins	60	0.0061006609
+2	ice cream,soda	60	0.0061006609
+2	other vegetables,specialty chocolate	60	0.0061006609
+2	pasta,whole milk	60	0.0061006609
+2	pip fruit,pork	60	0.0061006609
+2	tropical fruit,waffles	60	0.0061006609
+2	beef,domestic eggs	59	0.0059989832
+2	coffee,fruit/vegetable juice	59	0.0059989832
+2	dessert,fruit/vegetable juice	59	0.0059989832
+2	dishes,other vegetables	59	0.0059989832
+2	domestic eggs,napkins	59	0.0059989832
+2	frozen vegetables,sausage	59	0.0059989832
+2	fruit/vegetable juice,salty snack	59	0.0059989832
+2	salty snack,shopping bags	59	0.0059989832
+2	soft cheese,yogurt	59	0.0059989832
+2	bottled beer,pip fruit	58	0.0058973055
+2	bottled water,cream cheese	58	0.0058973055
+2	bottled water,onions	58	0.0058973055
+2	dessert,sausage	58	0.0058973055
+2	frankfurter,pork	58	0.0058973055
+2	hard cheese,rolls/buns	58	0.0058973055
+2	hygiene articles,rolls/buns	58	0.0058973055
+2	ice cream,whole milk	58	0.0058973055
+2	long life bakery product,pastry	58	0.0058973055
+2	beef,butter	57	0.0057956279
+2	bottled beer,butter	57	0.0057956279
+2	bottled water,chocolate	57	0.0057956279
+2	brown bread,butter	57	0.0057956279
+2	butter,chicken	57	0.0057956279
+2	butter,frozen vegetables	57	0.0057956279
+2	butter,newspapers	57	0.0057956279
+2	chicken,pork	57	0.0057956279
+2	chocolate,waffles	57	0.0057956279
+2	dessert,root vegetables	57	0.0057956279
+2	domestic eggs,white bread	57	0.0057956279
+2	hamburger meat,soda	57	0.0057956279
+2	long life bakery product,whipped/sour cream	57	0.0057956279
+2	bottled water,hygiene articles	56	0.0056939502
+2	citrus fruit,cream cheese	56	0.0056939502
+2	cream cheese,fruit/vegetable juice	56	0.0056939502
+2	curd,newspapers	56	0.0056939502
+2	margarine,shopping bags	56	0.0056939502
+2	onions,tropical fruit	56	0.0056939502
+2	beef,sausage	55	0.0055922725
+2	bottled beer,shopping bags	55	0.0055922725
+2	brown bread,pork	55	0.0055922725
+2	cake bar,whole milk	55	0.0055922725
+2	citrus fruit,onions	55	0.0055922725
+2	cream cheese,sausage	55	0.0055922725
+2	cream cheese,shopping bags	55	0.0055922725
+2	domestic eggs,pork	55	0.0055922725
+2	hard cheese,root vegetables	55	0.0055922725
+2	misc. beverages,other vegetables	55	0.0055922725
+2	other vegetables,specialty bar	55	0.0055922725
+2	pastry,white bread	55	0.0055922725
+2	rolls/buns,specialty bar	55	0.0055922725
+2	rolls/buns,specialty chocolate	55	0.0055922725
+2	root vegetables,sliced cheese	55	0.0055922725
+2	salty snack,tropical fruit	55	0.0055922725
+2	beverages,yogurt	54	0.0054905948
+2	butter milk,tropical fruit	54	0.0054905948
+2	butter,pork	54	0.0054905948
+2	candy,yogurt	54	0.0054905948
+2	chocolate,newspapers	54	0.0054905948
+2	frozen meals,tropical fruit	54	0.0054905948
+2	margarine,sugar	54	0.0054905948
+2	meat,soda	54	0.0054905948
+2	other vegetables,processed cheese	54	0.0054905948
+2	shopping bags,waffles	54	0.0054905948
+2	whipped/sour cream,white bread	54	0.0054905948
+2	berries,citrus fruit	53	0.0053889171
+2	beverages,rolls/buns	53	0.0053889171
+2	bottled beer,frankfurter	53	0.0053889171
+2	candy,tropical fruit	53	0.0053889171
+2	canned beer,yogurt	53	0.0053889171
+2	chewing gum,soda	53	0.0053889171
+2	curd,shopping bags	53	0.0053889171
+2	dessert,pastry	53	0.0053889171
+2	ham,tropical fruit	53	0.0053889171
+2	hygiene articles,root vegetables	53	0.0053889171
+2	long life bakery product,sausage	53	0.0053889171
+2	long life bakery product,shopping bags	53	0.0053889171
+2	rolls/buns,soft cheese	53	0.0053889171
+2	bottled water,chicken	52	0.0052872395
+2	bottled water,misc. beverages	52	0.0052872395
+2	chicken,sausage	52	0.0052872395
+2	chocolate,long life bakery product	52	0.0052872395
+2	citrus fruit,hygiene articles	52	0.0052872395
+2	dishes,whole milk	52	0.0052872395
+2	frankfurter,fruit/vegetable juice	52	0.0052872395
+2	long life bakery product,root vegetables	52	0.0052872395
+2	meat,sausage	52	0.0052872395
+2	meat,yogurt	52	0.0052872395
+2	oil,yogurt	52	0.0052872395
+2	onions,soda	52	0.0052872395
+2	processed cheese,soda	52	0.0052872395
+2	salty snack,sausage	52	0.0052872395
+2	sliced cheese,tropical fruit	52	0.0052872395
+2	beverages,other vegetables	51	0.0051855618
+2	bottled beer,brown bread	51	0.0051855618
+2	bottled beer,napkins	51	0.0051855618
+2	bottled beer,pork	51	0.0051855618
+2	bottled water,dessert	51	0.0051855618
+2	chicken,newspapers	51	0.0051855618
+2	curd,dessert	51	0.0051855618
+2	domestic eggs,frozen vegetables	51	0.0051855618
+2	frankfurter,white bread	51	0.0051855618
+2	hamburger meat,sausage	51	0.0051855618
+2	hard cheese,sausage	51	0.0051855618
+2	hygiene articles,shopping bags	51	0.0051855618
+2	mustard,whole milk	51	0.0051855618
+2	napkins,pork	51	0.0051855618
+2	other vegetables,semi-finished bread	51	0.0051855618
+2	pastry,salty snack	51	0.0051855618
+2	pastry,sugar	51	0.0051855618
+2	salty snack,whipped/sour cream	51	0.0051855618
+2	beef,fruit/vegetable juice	50	0.0050838841
+2	butter milk,pip fruit	50	0.0050838841
+2	butter milk,root vegetables	50	0.0050838841
+2	canned fish,other vegetables	50	0.0050838841
+2	chewing gum,whole milk	50	0.0050838841
+2	coffee,frankfurter	50	0.0050838841
+2	cream cheese,curd	50	0.0050838841
+2	cream cheese,domestic eggs	50	0.0050838841
+2	frankfurter,frozen vegetables	50	0.0050838841
+2	frozen vegetables,margarine	50	0.0050838841
+2	ham,white bread	50	0.0050838841
+2	ice cream,other vegetables	50	0.0050838841
+2	meat,root vegetables	50	0.0050838841
+2	oil,rolls/buns	50	0.0050838841
+2	onions,whipped/sour cream	50	0.0050838841
+2	sliced cheese,soda	50	0.0050838841
+2	waffles,whipped/sour cream	50	0.0050838841
+3	other vegetables,root vegetables,whole milk	228	0.0231825114
+3	other vegetables,whole milk,yogurt	219	0.0222674123
+3	other vegetables,rolls/buns,whole milk	176	0.0178952720
+3	other vegetables,tropical fruit,whole milk	168	0.0170818505
+3	rolls/buns,whole milk,yogurt	153	0.0155566853
+3	tropical fruit,whole milk,yogurt	149	0.0151499746
+3	other vegetables,whipped/sour cream,whole milk	144	0.0146415862
+3	root vegetables,whole milk,yogurt	143	0.0145399085
+3	other vegetables,soda,whole milk	137	0.0139298424
+3	other vegetables,pip fruit,whole milk	133	0.0135231317
+3	citrus fruit,other vegetables,whole milk	128	0.0130147433
+3	other vegetables,root vegetables,yogurt	127	0.0129130656
+3	rolls/buns,root vegetables,whole milk	125	0.0127097102
+3	domestic eggs,other vegetables,whole milk	121	0.0123029995
+3	other vegetables,root vegetables,tropical fruit	121	0.0123029995
+3	other vegetables,tropical fruit,yogurt	121	0.0123029995
+3	other vegetables,rolls/buns,root vegetables	120	0.0122013218
+3	root vegetables,tropical fruit,whole milk	118	0.0119979664
+3	butter,other vegetables,whole milk	113	0.0114895780
+3	other vegetables,rolls/buns,yogurt	113	0.0114895780
+3	rolls/buns,tropical fruit,whole milk	108	0.0109811896
+3	whipped/sour cream,whole milk,yogurt	107	0.0108795119
+3	bottled water,other vegetables,whole milk	106	0.0107778343
+3	other vegetables,pastry,whole milk	104	0.0105744789
+3	fruit/vegetable juice,other vegetables,whole milk	103	0.0104728012
+3	soda,whole milk,yogurt	103	0.0104728012
+3	citrus fruit,other vegetables,root vegetables	102	0.0103711235
+3	citrus fruit,whole milk,yogurt	101	0.0102694459
+3	other vegetables,pork,whole milk	100	0.0101677682
+3	other vegetables,sausage,whole milk	100	0.0101677682
+3	other vegetables,whipped/sour cream,yogurt	100	0.0101677682
+3	curd,whole milk,yogurt	99	0.0100660905
+3	curd,other vegetables,whole milk	97	0.0098627351
+3	other vegetables,rolls/buns,soda	97	0.0098627351
+3	bottled water,whole milk,yogurt	95	0.0096593798
+3	frozen vegetables,other vegetables,whole milk	95	0.0096593798
+3	rolls/buns,sausage,soda	95	0.0096593798
+3	pip fruit,whole milk,yogurt	94	0.0095577021
+3	fruit/vegetable juice,whole milk,yogurt	93	0.0094560244
+3	other vegetables,pip fruit,tropical fruit	93	0.0094560244
+3	root vegetables,whipped/sour cream,whole milk	93	0.0094560244
+3	brown bread,other vegetables,whole milk	92	0.0093543467
+3	butter,whole milk,yogurt	92	0.0093543467
+3	rolls/buns,sausage,whole milk	92	0.0093543467
+3	beef,other vegetables,whole milk	91	0.0092526690
+3	margarine,other vegetables,whole milk	91	0.0092526690
+3	citrus fruit,root vegetables,whole milk	90	0.0091509914
+3	pastry,whole milk,yogurt	90	0.0091509914
+3	citrus fruit,other vegetables,tropical fruit	89	0.0090493137
+3	citrus fruit,tropical fruit,whole milk	89	0.0090493137
+3	pip fruit,root vegetables,whole milk	88	0.0089476360
+3	other vegetables,rolls/buns,sausage	87	0.0088459583
+3	rolls/buns,soda,whole milk	87	0.0088459583
+3	bottled water,rolls/buns,whole milk	86	0.0087442806
+3	rolls/buns,tropical fruit,yogurt	86	0.0087442806
+3	sausage,whole milk,yogurt	86	0.0087442806
+3	rolls/buns,soda,yogurt	85	0.0086426029
+3	domestic eggs,root vegetables,whole milk	84	0.0085409253
+3	other vegetables,root vegetables,whipped/sour cream	84	0.0085409253
+3	pastry,rolls/buns,whole milk	84	0.0085409253
+3	chicken,other vegetables,whole milk	83	0.0084392476
+3	pip fruit,tropical fruit,whole milk	83	0.0084392476
+3	newspapers,other vegetables,whole milk	82	0.0083375699
+3	other vegetables,soda,yogurt	82	0.0083375699
+3	butter,root vegetables,whole milk	81	0.0082358922
+3	fruit/vegetable juice,other vegetables,yogurt	81	0.0082358922
+3	other vegetables,root vegetables,soda	81	0.0082358922
+3	pastry,soda,whole milk	81	0.0082358922
+3	bottled water,other vegetables,yogurt	80	0.0081342145
+3	other vegetables,pip fruit,root vegetables	80	0.0081342145
+3	other vegetables,pip fruit,yogurt	80	0.0081342145
+3	other vegetables,sausage,yogurt	80	0.0081342145
+3	root vegetables,soda,whole milk	80	0.0081342145
+3	root vegetables,tropical fruit,yogurt	80	0.0081342145
+3	beef,root vegetables,whole milk	79	0.0080325369
+3	bottled water,tropical fruit,whole milk	79	0.0080325369
+3	beef,other vegetables,root vegetables	78	0.0079308592
+3	margarine,rolls/buns,whole milk	78	0.0079308592
+3	tropical fruit,whipped/sour cream,whole milk	78	0.0079308592
+3	other vegetables,rolls/buns,tropical fruit	77	0.0078291815
+3	other vegetables,tropical fruit,whipped/sour cream	77	0.0078291815
+3	rolls/buns,whipped/sour cream,whole milk	77	0.0078291815
+3	soda,tropical fruit,whole milk	77	0.0078291815
+3	domestic eggs,whole milk,yogurt	76	0.0077275038
+3	root vegetables,sausage,whole milk	76	0.0077275038
+3	bottled beer,other vegetables,whole milk	75	0.0076258261
+3	citrus fruit,other vegetables,yogurt	75	0.0076258261
+3	frankfurter,other vegetables,whole milk	75	0.0076258261
+3	newspapers,rolls/buns,whole milk	75	0.0076258261
+3	other vegetables,shopping bags,whole milk	75	0.0076258261
+3	bottled water,soda,whole milk	74	0.0075241484
+3	bottled water,soda,yogurt	73	0.0074224708
+3	bottled water,other vegetables,rolls/buns	72	0.0073207931
+3	bottled water,root vegetables,whole milk	72	0.0073207931
+3	domestic eggs,other vegetables,root vegetables	72	0.0073207931
+3	citrus fruit,rolls/buns,whole milk	71	0.0072191154
+3	other vegetables,sausage,soda	71	0.0072191154
+3	other vegetables,soda,tropical fruit	71	0.0072191154
+3	rolls/buns,root vegetables,yogurt	71	0.0072191154
+3	sausage,tropical fruit,whole milk	71	0.0072191154
+3	bottled water,rolls/buns,yogurt	70	0.0071174377
+3	bottled water,tropical fruit,yogurt	70	0.0071174377
+3	brown bread,whole milk,yogurt	70	0.0071174377
+3	bottled water,other vegetables,root vegetables	69	0.0070157600
+3	margarine,whole milk,yogurt	69	0.0070157600
+3	other vegetables,pork,root vegetables	69	0.0070157600
+3	domestic eggs,tropical fruit,whole milk	68	0.0069140824
+3	beef,rolls/buns,whole milk	67	0.0068124047
+3	bottled water,rolls/buns,soda	67	0.0068124047
+3	napkins,other vegetables,whole milk	67	0.0068124047
+3	other vegetables,root vegetables,sausage	67	0.0068124047
+3	pork,root vegetables,whole milk	67	0.0068124047
+3	shopping bags,soda,whole milk	67	0.0068124047
+3	butter,whipped/sour cream,whole milk	66	0.0067107270
+3	cream cheese,other vegetables,whole milk	66	0.0067107270
+3	other vegetables,rolls/buns,whipped/sour cream	66	0.0067107270
+3	pastry,tropical fruit,whole milk	66	0.0067107270
+3	sausage,soda,whole milk	66	0.0067107270
+3	butter,other vegetables,root vegetables	65	0.0066090493
+3	butter,rolls/buns,whole milk	65	0.0066090493
+3	cream cheese,whole milk,yogurt	65	0.0066090493
+3	domestic eggs,rolls/buns,whole milk	65	0.0066090493
+3	fruit/vegetable juice,other vegetables,root vegetables	65	0.0066090493
+3	fruit/vegetable juice,other vegetables,tropical fruit	65	0.0066090493
+3	newspapers,whole milk,yogurt	65	0.0066090493
+3	onions,other vegetables,whole milk	65	0.0066090493
+3	other vegetables,pastry,yogurt	65	0.0066090493
+3	other vegetables,root vegetables,shopping bags	65	0.0066090493
+3	soda,tropical fruit,yogurt	65	0.0066090493
+3	curd,tropical fruit,whole milk	64	0.0065073716
+3	fruit/vegetable juice,root vegetables,whole milk	64	0.0065073716
+3	butter,other vegetables,yogurt	63	0.0064056940
+3	coffee,other vegetables,whole milk	63	0.0064056940
+3	pip fruit,tropical fruit,yogurt	63	0.0064056940
+3	root vegetables,whipped/sour cream,yogurt	63	0.0064056940
+3	citrus fruit,tropical fruit,yogurt	62	0.0063040163
+3	citrus fruit,whipped/sour cream,whole milk	62	0.0063040163
+3	hamburger meat,other vegetables,whole milk	62	0.0063040163
+3	other vegetables,sugar,whole milk	62	0.0063040163
+3	rolls/buns,shopping bags,soda	62	0.0063040163
+3	bottled water,other vegetables,tropical fruit	61	0.0062023386
+3	butter,tropical fruit,whole milk	61	0.0062023386
+3	curd,root vegetables,whole milk	61	0.0062023386
+3	frankfurter,whole milk,yogurt	61	0.0062023386
+3	frozen vegetables,root vegetables,whole milk	61	0.0062023386
+3	pip fruit,rolls/buns,whole milk	61	0.0062023386
+3	pork,rolls/buns,whole milk	61	0.0062023386
+3	tropical fruit,whipped/sour cream,yogurt	61	0.0062023386
+3	beef,whole milk,yogurt	60	0.0061006609
+3	bottled beer,bottled water,whole milk	60	0.0061006609
+3	curd,other vegetables,yogurt	60	0.0061006609
+3	frozen vegetables,other vegetables,root vegetables	60	0.0061006609
+3	frozen vegetables,whole milk,yogurt	60	0.0061006609
+3	fruit/vegetable juice,soda,whole milk	60	0.0061006609
+3	napkins,whole milk,yogurt	60	0.0061006609
+3	other vegetables,pastry,rolls/buns	60	0.0061006609
+3	butter,domestic eggs,whole milk	59	0.0059989832
+3	chicken,root vegetables,whole milk	59	0.0059989832
+3	citrus fruit,other vegetables,rolls/buns	59	0.0059989832
+3	frankfurter,rolls/buns,whole milk	59	0.0059989832
+3	fruit/vegetable juice,tropical fruit,whole milk	59	0.0059989832
+3	newspapers,other vegetables,root vegetables	59	0.0059989832
+3	other vegetables,sausage,tropical fruit	59	0.0059989832
+3	pip fruit,whipped/sour cream,whole milk	59	0.0059989832
+3	rolls/buns,sausage,shopping bags	59	0.0059989832
+3	rolls/buns,sausage,yogurt	59	0.0059989832
+3	bottled water,citrus fruit,whole milk	58	0.0058973055
+3	citrus fruit,other vegetables,pip fruit	58	0.0058973055
+3	curd,rolls/buns,whole milk	58	0.0058973055
+3	curd,whipped/sour cream,whole milk	58	0.0058973055
+3	domestic eggs,other vegetables,rolls/buns	58	0.0058973055
+3	margarine,other vegetables,root vegetables	58	0.0058973055
+3	other vegetables,pastry,root vegetables	58	0.0058973055
+3	other vegetables,white bread,whole milk	58	0.0058973055
+3	rolls/buns,root vegetables,tropical fruit	58	0.0058973055
+3	beef,other vegetables,rolls/buns	57	0.0057956279
+3	bottled water,fruit/vegetable juice,whole milk	57	0.0057956279
+3	butter,other vegetables,whipped/sour cream	57	0.0057956279
+3	citrus fruit,rolls/buns,yogurt	57	0.0057956279
+3	domestic eggs,other vegetables,yogurt	57	0.0057956279
+3	newspapers,root vegetables,whole milk	57	0.0057956279
+3	pastry,rolls/buns,yogurt	57	0.0057956279
+3	bottled water,other vegetables,soda	56	0.0056939502
+3	brown bread,root vegetables,whole milk	56	0.0056939502
+3	brown bread,tropical fruit,whole milk	56	0.0056939502
+3	butter,other vegetables,rolls/buns	56	0.0056939502
+3	chicken,other vegetables,root vegetables	56	0.0056939502
+3	citrus fruit,domestic eggs,whole milk	56	0.0056939502
+3	citrus fruit,other vegetables,whipped/sour cream	56	0.0056939502
+3	citrus fruit,root vegetables,tropical fruit	56	0.0056939502
+3	domestic eggs,whipped/sour cream,whole milk	56	0.0056939502
+3	long life bakery product,other vegetables,whole milk	56	0.0056939502
+3	margarine,other vegetables,yogurt	56	0.0056939502
+3	onions,other vegetables,root vegetables	56	0.0056939502
+3	pastry,root vegetables,whole milk	56	0.0056939502
+3	pastry,sausage,whole milk	56	0.0056939502
+3	sausage,shopping bags,soda	56	0.0056939502
+3	citrus fruit,pip fruit,tropical fruit	55	0.0055922725
+3	frankfurter,other vegetables,rolls/buns	55	0.0055922725
+3	fruit/vegetable juice,rolls/buns,whole milk	55	0.0055922725
+3	newspapers,other vegetables,yogurt	55	0.0055922725
+3	other vegetables,pip fruit,whipped/sour cream	55	0.0055922725
+3	other vegetables,pork,rolls/buns	55	0.0055922725
+3	pip fruit,sausage,whole milk	55	0.0055922725
+3	sausage,soda,yogurt	55	0.0055922725
+3	butter,other vegetables,tropical fruit	54	0.0054905948
+3	chocolate,other vegetables,whole milk	54	0.0054905948
+3	curd,other vegetables,root vegetables	54	0.0054905948
+3	newspapers,other vegetables,rolls/buns	54	0.0054905948
+3	other vegetables,pastry,soda	54	0.0054905948
+3	soda,whipped/sour cream,whole milk	54	0.0054905948
+3	bottled beer,rolls/buns,whole milk	53	0.0053889171
+3	bottled water,butter,whole milk	53	0.0053889171
+3	bottled water,rolls/buns,tropical fruit	53	0.0053889171
+3	domestic eggs,pip fruit,whole milk	53	0.0053889171
+3	other vegetables,sausage,shopping bags	53	0.0053889171
+3	other vegetables,shopping bags,soda	53	0.0053889171
+3	other vegetables,shopping bags,yogurt	53	0.0053889171
+3	pastry,rolls/buns,soda	53	0.0053889171
+3	rolls/buns,soda,tropical fruit	53	0.0053889171
+3	brown bread,rolls/buns,whole milk	52	0.0052872395
+3	chicken,rolls/buns,whole milk	52	0.0052872395
+3	cream cheese,other vegetables,yogurt	52	0.0052872395
+3	curd,other vegetables,tropical fruit	52	0.0052872395
+3	curd,tropical fruit,yogurt	52	0.0052872395
+3	frozen vegetables,other vegetables,yogurt	52	0.0052872395
+3	napkins,rolls/buns,whole milk	52	0.0052872395
+3	other vegetables,rolls/buns,shopping bags	52	0.0052872395
+3	pip fruit,root vegetables,tropical fruit	52	0.0052872395
+3	pip fruit,root vegetables,yogurt	52	0.0052872395
+3	rolls/buns,shopping bags,whole milk	52	0.0052872395
+3	root vegetables,shopping bags,whole milk	52	0.0052872395
+3	shopping bags,whole milk,yogurt	52	0.0052872395
+3	beef,other vegetables,yogurt	51	0.0051855618
+3	bottled beer,whole milk,yogurt	51	0.0051855618
+3	bottled water,fruit/vegetable juice,soda	51	0.0051855618
+3	bottled water,soda,tropical fruit	51	0.0051855618
+3	brown bread,other vegetables,yogurt	51	0.0051855618
+3	citrus fruit,pip fruit,whole milk	51	0.0051855618
+3	domestic eggs,margarine,whole milk	51	0.0051855618
+3	domestic eggs,soda,whole milk	51	0.0051855618
+3	frankfurter,tropical fruit,whole milk	51	0.0051855618
+3	hygiene articles,other vegetables,whole milk	51	0.0051855618
+3	margarine,other vegetables,rolls/buns	51	0.0051855618
+3	root vegetables,sausage,yogurt	51	0.0051855618
+3	bottled beer,bottled water,soda	50	0.0050838841
+3	bottled water,citrus fruit,other vegetables	50	0.0050838841
+3	bottled water,other vegetables,sausage	50	0.0050838841
+3	brown bread,soda,whole milk	50	0.0050838841
+3	butter,citrus fruit,whole milk	50	0.0050838841
+3	chocolate,soda,whole milk	50	0.0050838841
+3	coffee,whole milk,yogurt	50	0.0050838841
+3	domestic eggs,other vegetables,soda	50	0.0050838841
+3	domestic eggs,other vegetables,whipped/sour cream	50	0.0050838841
+3	frankfurter,root vegetables,whole milk	50	0.0050838841
+3	frozen vegetables,rolls/buns,whole milk	50	0.0050838841
+3	fruit/vegetable juice,soda,yogurt	50	0.0050838841
+3	newspapers,rolls/buns,yogurt	50	0.0050838841
+3	newspapers,tropical fruit,whole milk	50	0.0050838841
+3	oil,other vegetables,whole milk	50	0.0050838841
+3	other vegetables,pastry,tropical fruit	50	0.0050838841
+3	other vegetables,pip fruit,rolls/buns	50	0.0050838841
+3	pastry,pip fruit,whole milk	50	0.0050838841
+3	sausage,whipped/sour cream,whole milk	50	0.0050838841
+4	other vegetables,root vegetables,whole milk,yogurt	77	0.0078291815
+4	other vegetables,tropical fruit,whole milk,yogurt	75	0.0076258261
+4	other vegetables,root vegetables,tropical fruit,whole milk	69	0.0070157600
+4	other vegetables,rolls/buns,root vegetables,whole milk	61	0.0062023386
+4	other vegetables,rolls/buns,whole milk,yogurt	59	0.0059989832
+4	citrus fruit,other vegetables,root vegetables,whole milk	57	0.0057956279
+4	root vegetables,tropical fruit,whole milk,yogurt	56	0.0056939502
+4	other vegetables,whipped/sour cream,whole milk,yogurt	55	0.0055922725
+4	other vegetables,pip fruit,root vegetables,whole milk	54	0.0054905948
+4	other vegetables,root vegetables,whipped/sour cream,whole milk	51	0.0051855618
+4	fruit/vegetable juice,other vegetables,whole milk,yogurt	50	0.0050838841
+4	other vegetables,pip fruit,whole milk,yogurt	50	0.0050838841

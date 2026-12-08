@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "frequent_itemsets_byte_identical": true,
+  "association_rules_byte_identical": true,
+  "hdfs_frequent_itemsets_identical": true,
+  "hdfs_association_rules_identical": true,
+  "independent_oracle_verified_itemsets": 1001,
+  "independent_oracle_verified_rules": 487,
+  "num_transactions": 9835,
+  "min_support_count": 50,
+  "min_confidence": 0.3,
+  "local_elapsed_seconds": 2.0805,
+  "spark_elapsed_seconds": 308.03,
+  "spark_phase1_seconds": 22.6314,
+  "spark_phase2_seconds": 16.3653,
+  "spark_app_id": "application_1796696230181_0001",
+  "son_global_candidates_total": 1840,
+  "frequent_counts_by_k": {
+    "1": 120,
+    "2": 605,
+    "3": 264,
+    "4": 12
+  }
+}

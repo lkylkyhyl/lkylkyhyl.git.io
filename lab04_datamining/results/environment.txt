@@ -1,0 +1,24 @@
+Distributor ID:	Ubuntu
+Description:	Ubuntu 22.04.5 LTS
+Release:	22.04
+Codename:	jammy
+openjdk version "1.8.0_504"
+OpenJDK Runtime Environment (build 1.8.0_504-8u504-ga-1ubuntu1~22.04.3-b01)
+OpenJDK 64-Bit Server VM (build 25.504-b01, mixed mode)
+Hadoop 3.3.6
+Source code repository https://github.com/apache/hadoop.git -r 1be78238728da9266a4f88195058f08fd012bf9c
+Compiled by ubuntu on 2023-06-18T08:22Z
+Spark 3.5.3 (git revision 32232e9ed33) built for Hadoop 3.3.4
+Build flags: -B -Pmesos -Pyarn -Pkubernetes -Psparkr -Pscala-2.12 -Phadoop-3 -Phive -Phive-thriftserver
+Python 3.10.12
+               total        used        free      shared  buff/cache   available
+内存：      3.8Gi       1.2Gi       1.9Gi        13Mi       703Mi       2.4Gi
+交换：      3.8Gi          0B       3.8Gi
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/sda3        51G   19G   30G   39% /
+2161 ResourceManager
+1921 NameNode
+1986 DataNode
+2214 NodeManager
+2105 SecondaryNameNode
+2841 Jps

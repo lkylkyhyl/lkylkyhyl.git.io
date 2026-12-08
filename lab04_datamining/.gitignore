@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.crc
+build/
+tmp/
+qa/
+*.tmp
+~*.docx

@@ -1,0 +1,113 @@
+26/12/08 10:18:51 WARN Utils: Your hostname, sasuke-VirtualBox resolves to a loopback address: 127.0.1.1; using 10.0.2.15 instead (on interface enp0s3)
+26/12/08 10:18:51 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/08 10:19:02 INFO SparkContext: Running Spark version 3.5.3
+26/12/08 10:19:02 INFO SparkContext: OS info Linux, 6.8.0-138-generic, amd64
+26/12/08 10:19:02 INFO SparkContext: Java version 1.8.0_504
+26/12/08 10:19:04 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:19:05 INFO ResourceUtils: ==============================================================
+26/12/08 10:19:05 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:19:05 INFO ResourceUtils: ==============================================================
+26/12/08 10:19:05 INFO SparkContext: Submitted application: lab4-son-apriori-spark
+26/12/08 10:19:05 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:19:06 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/08 10:19:06 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:19:07 INFO SecurityManager: Changing view acls to: sasuke
+26/12/08 10:19:07 INFO SecurityManager: Changing modify acls to: sasuke
+26/12/08 10:19:07 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:19:07 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:19:07 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: sasuke; groups with view permissions: EMPTY; users with modify permissions: sasuke; groups with modify permissions: EMPTY
+26/12/08 10:19:09 INFO Utils: Successfully started service 'sparkDriver' on port 44327.
+26/12/08 10:19:10 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:19:10 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:19:11 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:19:11 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:19:11 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:19:12 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8df59346-ac7f-4fc2-bce8-1100c2fd5fb8
+26/12/08 10:19:12 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/08 10:19:13 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:19:16 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/08 10:19:26 INFO Configuration: resource-types.xml not found
+26/12/08 10:19:26 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/08 10:19:26 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (8192 MB per container)
+26/12/08 10:19:26 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/08 10:19:26 INFO Client: Setting up container launch context for our AM
+26/12/08 10:19:26 INFO Client: Setting up the launch environment for our AM container
+26/12/08 10:19:26 INFO Client: Preparing resources for our AM container
+26/12/08 10:19:27 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/08 10:20:15 INFO Client: Uploading resource file:/tmp/spark-a307c680-4469-46fe-8a3d-f16929942457/__spark_libs__858330281082400178.zip -> hdfs://localhost:9000/user/sasuke/.sparkStaging/application_1796696230181_0001/__spark_libs__858330281082400178.zip
+26/12/08 10:20:45 INFO Client: Uploading resource file:/home/sasuke/bigdata/spark-3.5.3-bin-hadoop3/python/lib/pyspark.zip -> hdfs://localhost:9000/user/sasuke/.sparkStaging/application_1796696230181_0001/pyspark.zip
+26/12/08 10:20:45 INFO Client: Uploading resource file:/home/sasuke/bigdata/spark-3.5.3-bin-hadoop3/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:9000/user/sasuke/.sparkStaging/application_1796696230181_0001/py4j-0.10.9.7-src.zip
+26/12/08 10:20:47 INFO Client: Uploading resource file:/tmp/spark-a307c680-4469-46fe-8a3d-f16929942457/__spark_conf__6101435989780096217.zip -> hdfs://localhost:9000/user/sasuke/.sparkStaging/application_1796696230181_0001/__spark_conf__.zip
+26/12/08 10:20:47 INFO SecurityManager: Changing view acls to: sasuke
+26/12/08 10:20:47 INFO SecurityManager: Changing modify acls to: sasuke
+26/12/08 10:20:47 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:20:47 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:20:47 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: sasuke; groups with view permissions: EMPTY; users with modify permissions: sasuke; groups with modify permissions: EMPTY
+26/12/08 10:20:48 INFO Client: Submitting application application_1796696230181_0001 to ResourceManager
+26/12/08 10:20:50 INFO YarnClientImpl: Submitted application application_1796696230181_0001
+26/12/08 10:20:51 INFO Client: Application report for application_1796696230181_0001 (state: ACCEPTED)
+26/12/08 10:20:51 INFO Client: 
+	 client token: N/A
+	 diagnostics: [星期二 十二月 08 10:20:50 +0800 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696449088
+	 final status: UNDEFINED
+	 tracking URL: http://sasuke-VirtualBox:8088/proxy/application_1796696230181_0001/
+	 user: sasuke
+26/12/08 10:21:22 INFO Client: Application report for application_1796696230181_0001 (state: ACCEPTED)
+26/12/08 10:21:44 INFO Client: Application report for application_1796696230181_0001 (state: RUNNING)
+26/12/08 10:21:44 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.0.2.15
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696449088
+	 final status: UNDEFINED
+	 tracking URL: http://sasuke-VirtualBox:8088/proxy/application_1796696230181_0001/
+	 user: sasuke
+26/12/08 10:21:44 INFO YarnClientSchedulerBackend: Application application_1796696230181_0001 has started running.
+26/12/08 10:21:45 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37487.
+26/12/08 10:21:45 INFO NettyBlockTransferService: Server created on 10.0.2.15:37487
+26/12/08 10:21:45 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:21:45 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.0.2.15, 37487, None)
+26/12/08 10:21:45 INFO BlockManagerMasterEndpoint: Registering block manager 10.0.2.15:37487 with 117.0 MiB RAM, BlockManagerId(driver, 10.0.2.15, 37487, None)
+26/12/08 10:21:45 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.0.2.15, 37487, None)
+26/12/08 10:21:45 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.0.2.15, 37487, None)
+26/12/08 10:21:52 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> sasuke-VirtualBox, PROXY_URI_BASES -> http://sasuke-VirtualBox:8088/proxy/application_1796696230181_0001), /proxy/application_1796696230181_0001
+26/12/08 10:21:54 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+26/12/08 10:22:52 WARN YarnScheduler: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+26/12/08 10:23:07 WARN YarnScheduler: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+26/12/08 10:23:22 WARN YarnScheduler: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+26/12/08 10:23:37 WARN YarnScheduler: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+{
+  "mode": "spark_rdd_son_apriori",
+  "spark_master": "yarn",
+  "spark_app_id": "application_1796696230181_0001",
+  "rdd_partitions": 4,
+  "num_transactions": 9835,
+  "unique_items": 169,
+  "min_support_ratio": 0.005,
+  "min_support_count": 50,
+  "min_confidence": 0.3,
+  "son_global_candidates_total": 1840,
+  "son_global_candidates_by_k": {
+    "1": 129,
+    "2": 988,
+    "3": 651,
+    "4": 72
+  },
+  "frequent_counts_by_k": {
+    "1": 120,
+    "2": 605,
+    "3": 264,
+    "4": 12
+  },
+  "total_frequent_itemsets": 1001,
+  "total_association_rules": 487,
+  "phase1_seconds": 22.6314,
+  "phase2_seconds": 16.3653,
+  "elapsed_seconds": 308.03
+}
