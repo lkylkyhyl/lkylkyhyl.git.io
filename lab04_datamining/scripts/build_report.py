@@ -8,9 +8,10 @@ import docx
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Inches, Pt
+from docx.shared import Inches, Pt, RGBColor
 import pypdf
 import win32com.client
 
@@ -21,11 +22,14 @@ OUTPUT_DOCX = ROOT / "202400390065-侯亚琳-实验四.docx"
 OUTPUT_PDF = ROOT / "202400390065-侯亚琳-实验四.pdf"
 
 
-def set_run_font(run, font_name="SimSun", font_size=12, bold=False, italic=False):
+def set_run_font(run, font_name="SimSun", font_size=12, bold=False, italic=False, color=None, underline=False):
     run.bold = bold
     run.italic = italic
+    run.underline = underline
     run.font.name = font_name
     run.font.size = Pt(font_size)
+    if color is not None:
+        run.font.color.rgb = color
     if run._element.rPr is None:
         run._element.get_or_add_rPr()
     rfonts = run._element.rPr.rFonts
@@ -33,6 +37,45 @@ def set_run_font(run, font_name="SimSun", font_size=12, bold=False, italic=False
         rfonts = OxmlElement("w:rFonts")
         run._element.rPr.insert(0, rfonts)
     rfonts.set(qn("w:eastAsia"), font_name)
+
+
+def add_hyperlink(paragraph, url: str, text: str, font_size=12):
+    """Insert a clickable external hyperlink formatted in SimSun."""
+    part = paragraph.part
+    r_id = part.relate_to(url, RT.HYPERLINK, is_external=True)
+    hyperlink = OxmlElement("w:hyperlink")
+    hyperlink.set(qn("r:id"), r_id)
+
+    new_run = OxmlElement("w:r")
+    r_pr = OxmlElement("w:rPr")
+    r_fonts = OxmlElement("w:rFonts")
+    r_fonts.set(qn("w:ascii"), "SimSun")
+    r_fonts.set(qn("w:hAnsi"), "SimSun")
+    r_fonts.set(qn("w:eastAsia"), "SimSun")
+    r_pr.append(r_fonts)
+
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(font_size * 2)))
+    sz_cs = OxmlElement("w:szCs")
+    sz_cs.set(qn("w:val"), str(int(font_size * 2)))
+    r_pr.append(sz)
+    r_pr.append(sz_cs)
+
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "0563C1")
+    r_pr.append(color)
+
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    r_pr.append(u)
+
+    new_run.append(r_pr)
+    t = OxmlElement("w:t")
+    t.text = text
+    new_run.append(t)
+    hyperlink.append(new_run)
+    paragraph._p.append(hyperlink)
+    return hyperlink
 
 
 def clear_cell_completely(cell):
@@ -199,7 +242,16 @@ def generate_report():
     set_cell_text(table.rows[1].cells[0], "日期：", "2026.12.08")
     set_cell_text(table.rows[1].cells[1], "班级：", "人工智能2班")
     set_cell_text(table.rows[1].cells[2], "姓名：", "侯亚琳")
-    set_cell_text(table.rows[2].cells[0], "Email：", "2070575920@qq.com")
+    p_email = set_cell_text(table.rows[2].cells[0], "Email：", "2070575920@qq.com")
+    p_repo = add_p(table.rows[2].cells[0], "", space_before=0, space_after=1)
+    r_repo_lbl = p_repo.add_run("GitHub 公开仓库：")
+    set_run_font(r_repo_lbl, "SimSun", 12, bold=True)
+    add_hyperlink(
+        p_repo,
+        "https://github.com/lkylkyhyl/lkylkyhyl.git.io/tree/main/lab04_datamining",
+        "https://github.com/lkylkyhyl/lkylkyhyl.git.io/tree/main/lab04_datamining",
+        font_size=11,
+    )
 
     # Row 3: 实验目的
     set_cell_text(
@@ -362,10 +414,20 @@ def generate_report():
     )
 
     add_p(c_steps, "5. GitHub 代码仓库说明：", bold=True, space_before=2)
+    p_git1 = add_p(c_steps, "实验全部源码、数据集、运行脚本、原始日志及验证报告已上传至公开 GitHub 仓库：", space_before=1, space_after=1)
+    p_git2 = add_p(c_steps, "", space_before=0, space_after=1)
+    set_run_font(p_git2.add_run("• 仓库主页："), "SimSun", 12)
+    add_hyperlink(p_git2, "https://github.com/lkylkyhyl/lkylkyhyl.git.io", "https://github.com/lkylkyhyl/lkylkyhyl.git.io", font_size=12)
+    p_git3 = add_p(c_steps, "", space_before=0, space_after=1)
+    set_run_font(p_git3.add_run("• 实验四目录："), "SimSun", 12)
+    add_hyperlink(
+        p_git3,
+        "https://github.com/lkylkyhyl/lkylkyhyl.git.io/tree/main/lab04_datamining",
+        "https://github.com/lkylkyhyl/lkylkyhyl.git.io/tree/main/lab04_datamining",
+        font_size=11.5,
+    )
     add_p(
         c_steps,
-        "实验全部源码、数据集、运行脚本、原始日志及验证报告已整理上传至公开 GitHub 仓库：\n"
-        "• 仓库主页：https://github.com/lkylkyhyl/lkylkyhyl.git.io（实验四目录：lab04_datamining/）\n"
         "• 目录清单：src/apriori_local.py（单机版）、src/son_apriori_spark.py（Spark 并行版）、"
         "data/groceries.csv、scripts/run_spark_son.sh、scripts/verify_consistency.py 及实验报告 PDF。",
     )
